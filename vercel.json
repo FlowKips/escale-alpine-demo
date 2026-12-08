@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    { "source": "/api/guides/bourg", "destination": "/data/bourg.json" }
+  ],
+  "headers": [
+    { "source": "/sw.js", "headers": [{ "key": "Cache-Control", "value": "no-cache" }] }
+  ]
+}

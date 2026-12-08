@@ -1,0 +1,67 @@
+.gt-dialog {
+  box-sizing: border-box;
+  width: min(520px, calc(100vw - 28px));
+  max-width: none;
+  max-height: min(760px, calc(100dvh - 28px));
+  padding: 0;
+  overflow: auto;
+  margin: auto;
+  border: 1px solid #d6dfd8;
+  border-radius: 17px;
+  color: #123e43;
+  background: #fffefa;
+  box-shadow: 0 16px 70px #0f373855;
+  font: 400 15px/1.45 var(--sans, system-ui, sans-serif);
+  overscroll-behavior: contain;
+}
+.gt-dialog::backdrop { background: #102e33ad; backdrop-filter: blur(4px); }
+.gt-dialog *, .gt-card-wrap { box-sizing: border-box; }
+.gt-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 13px 15px 13px 20px; border-bottom: 1px solid #d6dfd8; }
+.gt-head h2 { margin: 0; color: #123e43; font: 680 23px/1.12 var(--sans, system-ui, sans-serif); letter-spacing: -.045em; }
+.gt-close {
+  width: 42px; height: 42px; flex: 0 0 42px; display: grid; place-items: center;
+  padding: 0; border: 0; border-radius: 50%; color: #123e43; background: #eaf0e5;
+}
+.gt-dialog button,.gt-flag { font-family: inherit; cursor: pointer; }
+.gt-dialog svg,.gt-flag svg { width: 18px; height: 18px; flex-shrink: 0; }
+.gt-body { padding: 17px 20px 20px; }
+.gt-search-input { display: flex; align-items: center; gap: 9px; padding: 0 13px; min-height: 46px; border: 1px solid #98ada4; border-radius: 8px; }
+.gt-search-input:focus-within { outline: 2px solid #638784; outline-offset: 1px; }
+.gt-search-input input { border: 0; box-shadow: none; outline: 0; font: inherit; color: #123e43; background: transparent; padding: 10px 0; width: 100%; }
+.gt-hits { margin: 15px 0 7px; color: #526664; font-size: 13px; font-weight: 600; }
+.gt-results { max-height: min(53dvh, 445px); overflow-y: auto; overscroll-behavior: contain; }
+.gt-result { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; min-height: 52px; padding: 8px; background: transparent; color: #123e43; text-align: left; border: 0; border-bottom: 1px solid #d6dfd8; }
+.gt-result:hover,.gt-result:focus-visible { background: #edf2e8; }
+.gt-result small, .gt-result strong { display: block; }
+.gt-result small { font-size: 11px; color: #536963; }
+.gt-result strong { font-size: 15px; font-weight: 680; }
+.gt-result:last-child { border-bottom: 0; }
+.gt-card-wrap { position: relative; display: flex; min-width: 0; }
+.gt-card-wrap > .card { width: 100%; }
+.gt-flag, details .gt-flag, .arrival-walk .gt-flag {
+  display: inline-flex; gap: 6px; align-items: center; min-height: 44px; margin: 2px 0 0; padding: 7px 4px;
+  border: 0; border-radius: 5px; background: transparent; color: #48635e;
+  font-size: 12px; font-weight: 590; line-height: 1.2; text-decoration: none; text-align: left;
+}
+.gt-flag svg { height: 15px; width: 15px; }
+.gt-flag:hover, details .gt-flag:hover, .arrival-walk .gt-flag:hover { text-decoration: underline; text-underline-offset: 3px; }
+.gt-flag.gt-compact { width: 42px; height: 42px; min-height: 42px; justify-content: center; margin: 0; padding: 0; background: #143b3ef0; color: #fff; border: 1px solid #d5e0dc6b; border-radius: 50%; }
+.gt-compact span { display: none; }
+.gt-card-wrap > .gt-compact { position: absolute; top: 8px; right: 8px; width: 34px; min-height: 34px; height: 34px; }
+.gt-section { margin: 0 0 15px; font-size: 14px; color: #506765; }
+.gt-report-form { display: grid; gap: 8px; }
+.gt-report-form label { font-size: 14px; font-weight: 650; }
+.gt-report-form textarea { width: 100%; max-height: 35dvh; min-height: 94px; resize: vertical; padding: 9px 11px; border: 1px solid #98ada4; border-radius: 8px; font: inherit; color: #123e43; background: #fffefa; }
+.gt-submit { min-height: 46px; margin-top: 5px; border: 0; border-radius: 8px; background: #e2ef9b; color: #123e43; font-size: 14px; font-weight: 690; }
+.gt-submit:disabled { opacity: .7; cursor: wait; }
+.gt-info { margin: 0; color: #425b56; font-size: 14px; }
+.gt-info:empty { display: none; }
+@media (max-width: 700px) {
+  .gt-card-wrap > .gt-compact { right: 4px; top: 50%; transform: translateY(-50%); height: 42px; width: 42px; min-height: 42px; border: 0; color: #526664; background: transparent; }
+  .gt-card-wrap > .card { padding-right: 41px; }
+  .gt-head { padding: 10px 12px 10px 16px; }
+  .gt-head h2 { font-size: 20px; }
+  .gt-body { padding: 13px 15px 17px; }
+  .gt-dialog { max-height: calc(100dvh - 18px); }
+  .gt-search-input input, .gt-report-form textarea { font-size: 16px; }
+}

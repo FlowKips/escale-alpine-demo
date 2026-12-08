@@ -1,0 +1,353 @@
+#services {
+  --service-ink: #123e43;
+  --service-accent: #e2ef9b;
+  --service-cream: #fcfbf5;
+  margin-top: 21px;
+}
+#services.service-navigation-used {
+  min-height: calc(100svh - 30px);
+}
+.service-tabs {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  margin-bottom: 20px;
+  padding: 5px;
+  color: #fff;
+  background: var(--service-ink);
+  border-radius: 12px;
+}
+.service-tabs button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 46px;
+  padding: 8px;
+  border: 0;
+  border-radius: 8px;
+  font: 600 14px var(--sans);
+  color: #e6eeea;
+  background: transparent;
+}
+.service-tabs button:hover {
+  background: #245157;
+}
+.service-tabs button[aria-selected="true"] {
+  color: var(--service-ink);
+  background: var(--service-accent);
+}
+.service-tabs button:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: -3px;
+  box-shadow: inset 0 0 0 5px var(--service-ink);
+}
+.service-tabs svg, .service-panel svg {
+  width: 18px;
+  height: 18px;
+  flex: none;
+  stroke-width: 1.65;
+}
+.service-panel:not([hidden]) {
+  display: grid;
+  grid-template-columns: minmax(220px, .75fr) 1.4fr;
+  overflow: hidden;
+  border: 1px solid #d5dad1;
+  border-radius: 15px;
+  background: var(--service-cream);
+}
+.service-panel:focus-visible, .arrival-service-panel:focus-visible {
+  outline: 3px solid #a36943;
+  outline-offset: 3px;
+}
+.service-masthead {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 34px;
+  min-height: 248px;
+  padding: clamp(24px, 3vw, 40px);
+  background: var(--service-ink);
+  color: #fff;
+}
+.service-masthead::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(110deg, #123e43b8, #10323758 85%), linear-gradient(to top, #0d3036dd, transparent 70%), url('assets/alpes.jpg') 65% 58% / cover;
+}
+.service-masthead-contact::before {
+  background-position: 48% 47%;
+}
+.service-masthead-departure::before {
+  background-position: 85% 65%;
+}
+.service-symbol {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  background: var(--service-accent);
+  color: var(--service-ink);
+  border-radius: 11px;
+}
+.service-symbol svg {
+  width: 23px;
+  height: 23px;
+}
+.service-panel h3 {
+  max-width: 13em;
+  margin: 0;
+  font: 600 clamp(28px, 3.1vw, 48px)/1.06 var(--serif);
+  letter-spacing: -.055em;
+  text-wrap: balance;
+}
+.service-content {
+  min-width: 0;
+  align-self: center;
+  padding: clamp(24px, 3.2vw, 44px);
+}
+.service-information h4 {
+  margin: 0 0 8px;
+  color: var(--service-ink);
+  font: 700 17px/1.3 var(--sans);
+  letter-spacing: -.025em;
+}
+.service-information p, .service-information address {
+  font: 400 15px/1.6 var(--sans);
+  color: #425655;
+}
+.service-information p {
+  margin: 0;
+}
+.service-information address {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin: 8px 0 0;
+}
+.service-information address svg {
+  width: 14px;
+  height: 14px;
+  transform: translateY(2px);
+}
+.service-map-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+  margin-top: 14px;
+}
+.service-information a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  gap: 8px;
+  font-weight: 650;
+  font-size: 13px;
+}
+.service-information a:first-child {
+  border-radius: 8px;
+  padding: 10px 14px;
+  background: var(--service-ink);
+  color: white;
+}
+.service-information a svg {
+  width: 14px;
+  height: 14px;
+}
+.service-information a:hover {
+  text-decoration: underline;
+}
+.wifi-credentials {
+  display: grid;
+  gap: 12px;
+  margin: 14px 0 0;
+}
+.wifi-credentials > div {
+  padding: 11px 15px;
+  border: 1px solid #dce1d2;
+  border-radius: 9px;
+  background: #f0f3e8;
+}
+.wifi-credentials dt {
+  color: #435858;
+  font: 550 12px/1.45 var(--sans);
+}
+.wifi-credentials dd {
+  margin: 3px 0 0;
+  color: var(--service-ink);
+  font: 550 16px/1.45 monospace;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.wifi-credentials .wifi-empty {
+  font: 500 15px/1.45 var(--sans);
+}
+#services #arrivee {
+  padding-top: 10px;
+}
+@media (max-width: 700px) {
+  :root {
+    --service-nav-height: calc(67px + env(safe-area-inset-bottom, 0px));
+    scroll-padding-bottom: calc(var(--service-nav-height) + 10px);
+  }
+  body {
+    padding-bottom: var(--service-nav-height);
+  }
+  #services {
+    margin-top: 0;
+  }
+  #services.service-navigation-used {
+    min-height: calc(100svh - var(--service-nav-height) - 25px);
+  }
+  .service-tabs {
+    position: fixed;
+    z-index: 20;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    margin: 0;
+    padding: 5px max(5px, env(safe-area-inset-right)) calc(5px + env(safe-area-inset-bottom)) max(5px, env(safe-area-inset-left));
+    height: var(--service-nav-height);
+    border-radius: 0;
+    box-shadow: 0 -3px 14px #143b3c18;
+  }
+  .service-tabs button {
+    flex-direction: column;
+    gap: 4px;
+    min-height: 0;
+    padding: 4px 0;
+    border-radius: 8px;
+    font-size: 11.5px;
+    line-height: 1.1;
+  }
+  .service-tabs button svg {
+    width: 20px;
+    height: 20px;
+  }
+  .service-panel:not([hidden]) {
+    display: block;
+    border-radius: 13px;
+  }
+  .service-masthead {
+    min-height: 160px;
+    gap: 22px;
+    padding: 20px;
+  }
+  .service-masthead::before {
+    background-position: center 53%;
+  }
+  .service-symbol {
+    width: 35px;
+    height: 35px;
+    border-radius: 8px;
+  }
+  .service-symbol svg {
+    width: 20px;
+    height: 20px;
+  }
+  .service-panel h3 {
+    font-size: clamp(29px, 8.6vw, 37px);
+  }
+  .service-content {
+    padding: 22px 18px;
+  }
+}
+.host-card {
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #d5dad1;
+}
+.host-identity {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+.host-identity strong, .host-role {
+  display: block;
+}
+.host-identity strong {
+  margin-top: 2px;
+  font: 650 22px/1.2 var(--sans);
+  color: var(--service-ink);
+}
+.host-role {
+  color: #435858;
+  font-size: 13px;
+}
+.host-initials {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  font: 600 18px var(--serif);
+  color: var(--service-ink);
+  background: var(--service-accent);
+}
+.host-call {
+  min-height: 45px;
+  padding: 10px 15px;
+  margin-top: 13px;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: white;
+  background: var(--service-ink);
+  border: none;
+  border-radius: 8px;
+  font: 650 14px var(--sans);
+}
+.host-call:hover {
+  background: #245157;
+}
+.service-information .call-status:not(:empty) {
+  margin-top: 10px;
+}
+.key-return {
+  margin-top: 20px;
+  border-top: 1px solid #d5dad1;
+  padding-top: 18px;
+}
+.key-return-body {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  margin-top: 12px;
+}
+.key-return ol {
+  margin: 0;
+  padding-left: 22px;
+  flex: 1;
+  color: #425655;
+  font-size: 14px;
+  line-height: 1.55;
+}
+.key-return li {
+  padding-left: 2px;
+  margin-bottom: 9px;
+}
+.key-return li::marker {
+  font-weight: 650;
+  color: var(--service-ink);
+}
+.key-return img {
+  width: min(33%, 135px);
+  height: auto;
+  border-radius: 8px;
+}
+@media (max-width: 430px) {
+  .key-return-body {
+    flex-direction: column;
+  }
+  .key-return img {
+    width: min(100%, 200px);
+  }
+}

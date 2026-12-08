@@ -1,0 +1,31 @@
+{
+  "id": "bourg",
+  "name": "Bourg-Saint-Maurice",
+  "address": "15 place de la Gare, 73700 Bourg-Saint-Maurice",
+  "ssid": "EscaleAlpine-Demo",
+  "password": "Marmotte-73700",
+  "gateCode": "DEMO-4826",
+  "photos": [
+    "assets/step1.jpg",
+    "assets/step2.jpg",
+    "assets/step3.jpg",
+    "assets/step3-palier.jpg",
+    "assets/step4.jpg"
+  ],
+  "instructions": [
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "instructionsEn": [
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "common": "",
+  "commonEn": ""
+}

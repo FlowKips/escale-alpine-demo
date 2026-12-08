@@ -1,0 +1,30 @@
+#stay { margin-bottom:10px; border:1px solid var(--line); border-radius:14px; background:var(--white); }
+#stay:empty { display:none; }
+.stay-bar { display:flex; flex-wrap:wrap; align-items:center; gap:0 12px; padding:3px 14px; }
+.stay-status { display:flex; align-items:center; gap:9px; flex:1; padding-block:5px; }
+.stay-status svg { flex:none; width:19px; height:19px; }
+.stay-status strong { font-size:14px; line-height:1.2; font-weight:690; display:block; }
+.stay-status span { font-size:12px; color:var(--muted); line-height:1.35; display:block; margin-top:2px; }
+#stay button,#stay a { font:650 13px/1.3 var(--sans); min-height:44px; }
+.stay-edit,.stay-cancel,.stay-clear { border:0; background:none; padding:4px 2px; text-decoration:underline; text-underline-offset:3px; }
+.stay-actions { display:flex; gap:7px; align-items:center; order:0; padding-block:3px; }
+.stay-actions > * { display:inline-flex; align-items:center; justify-content:center; border-radius:9px; background:#edf1e8; color:var(--ink); padding:7px 12px; border:1px solid var(--line); }
+.stay-actions > :first-child { background:var(--ink); color:#fff; border-color:var(--ink); }
+#stay-dates { border-top:1px solid var(--line); padding:15px; }
+.stay-inputs,.stay-form-actions { display:flex; align-items:center; flex-wrap:wrap; gap:10px; }
+.stay-inputs label { font-size:13px; font-weight:650; }
+.stay-inputs input { box-sizing:border-box; display:block; width:100%; min-width:0; min-height:44px; font:500 15px var(--sans); color:var(--ink); padding:8px; background:#fff; border:1px solid #879e96; border-radius:8px; margin-top:4px; }
+#stay-dates p { margin:9px 0; color:var(--muted); font-size:12px; }
+#stay-dates button[type=submit] { background:var(--ink); color:white; border:0; border-radius:8px; padding:8px 14px; }
+#stay-dates button.stay-clear { margin-left:auto; }
+@media (max-width:700px) {
+  .stay-bar { padding-inline:11px; gap:0 6px; }
+  .stay-status { gap:7px; }
+  .stay-status strong { font-size:13px; }
+  #stay button,#stay a { font-size:12px; }
+  .stay-actions { width:100%; padding:0 0 8px; }
+  .stay-actions > * { flex:1; }
+  #stay-dates { padding:11px; }
+  .stay-inputs { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:7px; }
+  .stay-inputs input { font-size:16px; }
+}
