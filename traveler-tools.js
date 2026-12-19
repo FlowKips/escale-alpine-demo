@@ -61,10 +61,17 @@
     root?.querySelectorAll('[data-service]').forEach(tab => {
       const key = tab.dataset.service;
       if (key === 'arrival') return;
+      if (key === 'map') {
+        add(t.amenities, text(tab), t.nearby + ' 3D', () => window.selectService('map'));
+        return;
+      }
       const panel = document.getElementById(tab.getAttribute('aria-controls'));
       const title = text(tab);
       add(t.amenities, title, text(panel), () => { window.selectService(key); focusOn(panel?.querySelector('h3') ?? tab); });
     });
+    for (const place of window.nearbyPlaces || []) {
+      add(t.nearby, place.name, place.address + ' ' + place[document.documentElement.lang], () => window.openPlace(place.id));
+    }
     const data = window.guideData || {};
     const address = document.querySelector('.address');
     add(t.lodging, t.address, [data.name, data.address, text(address)].join(' '), () => { window.selectService('arrival', false); focusOn(address); });
@@ -83,7 +90,7 @@
         if (slide === 3) document.querySelector('.arrival-walk [data-slide="3"]')?.click();
       });
     });
-    for (const [selector, category] of [['.apartment details', t.apartment], ['#nearby details', t.nearby], ['#questions details', t.questions]]) {
+    for (const [selector, category] of [['.apartment details', t.apartment], ['#questions details', t.questions]]) {
       all(selector).forEach(detail => {
         const summary = detail.querySelector('summary');
         const title = text(summary?.querySelector('strong') ?? summary);
@@ -94,7 +101,7 @@
         });
       });
     }
-    const stay = document.querySelector('#stay .stay-edit');
+    const stay = document.querySelector('#dates-toggle');
     if (stay) add(t.lodging, text(stay), text(document.querySelector('#stay')), () => {
       window.selectService('arrival',false);
       if (stay.getAttribute('aria-expanded') !== 'true') stay.click();
@@ -266,12 +273,11 @@
     });
     const groups = [
       ['.apartment details', ['Chauffage', 'Tri des déchets']],
-      ['#nearby details', ['À proximité · Courses du soir','À proximité · Petit-déjeuner','À proximité · Funiculaire']],
       ['#questions details', ['FAQ · Portail fermé','FAQ · Boîte à clés']]
     ];
     groups.forEach(([selector, sections]) => all(selector).forEach((detail, i) => {
       const summary = detail.querySelector('summary');
-      flag(detail.querySelector('.nearby-route') ?? detail, text(summary?.querySelector('strong') ?? summary), false, sections[i]);
+      flag(detail, text(summary?.querySelector('strong') ?? summary), false, sections[i]);
     }));
     const common = document.querySelector('[data-common]');
     if (common && !common.hidden) flag(common, text(common.querySelector('h2,h3')), false, 'Le mot de votre hôte');
@@ -280,8 +286,8 @@
       const slide = Number(document.querySelector('.arrival-walk [aria-current]')?.dataset.slide);
       flag(walk, text(walk.querySelector('.arrival-step')) + ' · ' + text(walk.querySelector('h2')), false, stepGroups[[0,1,2,2,3][slide]]);
     }
-    const hero = document.querySelector('.hero-actions');
-    flag(hero,t.address + ' · ' + t.times,true,'Adresse et horaires');
+    const hero = document.querySelector('footer > div');
+    flag(hero,t.address + ' · ' + t.times,false,'Adresse et horaires');
   }
 
   let observer;
@@ -290,7 +296,7 @@
     if (observer) return;
     observer = new MutationObserver(records => {
       if (records.some(record => [...record.addedNodes].some(el => el.nodeType === 1 &&
-        (el.matches('.arrival-layout,.arrival-content,.card,.service-panel,.nearby-card,details') || el.querySelector('.arrival-content,.service-panel,.card,.nearby-card'))))) attach();
+        (el.matches('.arrival-layout,.arrival-content,.card,.service-panel,details') || el.querySelector('.arrival-content,.service-panel,.card'))))) attach();
     });
     observer.observe(document.body,{childList:true,subtree:true});
   };

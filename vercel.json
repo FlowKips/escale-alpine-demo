@@ -1,5 +1,6 @@
 {
   "rewrites": [
+    { "source": "/bourg", "destination": "/index.html" },
     { "source": "/api/guides/bourg", "destination": "/data/bourg.json" }
   ],
   "headers": [

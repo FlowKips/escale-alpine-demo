@@ -4,18 +4,18 @@ const namespace = 'escale-demo-publique-v1:' + base.pathname + ':';
 const directoryName = namespace + 'directory';
 const saves = new Map();
 const bundledAssets = [
-  'assets/alpes.jpg', 'assets/thermostat.jpg',
-  'assets/dm-sans.woff2', 'assets/lora.woff2', 'assets/lora-italic.woff2'
+  'assets/alpages.webp', 'assets/favicon.svg', 'data/bourg-map.json', 'data/routes.json', 'data/places.json', 'assets/thermostat.jpg',
+  'assets/dm-sans.woff2', 'assets/newsreader-latin-standard-normal.woff2', 'assets/newsreader-latin-standard-italic.woff2'
 ];
 const shellFiles = new Set([
   'assets/fonts.css', 'style.css', 'app.js', 'walk.js', 'walk.css', 'services.js',
-  'services.css', 'nearby.js', 'nearby.css', 'guest-data.js', 'traveler-tools.js',
+  'services.css', 'extras.css', 'basemap.js', 'nearby.js', 'nearby.css', 'guest-data.js', 'traveler-tools.js',
   'traveler-tools.css', 'stay.js', 'stay.css', 'offline.js'
 ].map(path => new URL(path, base).pathname));
 
 function guideFor(page) {
   const url = new URL(page);
-  if (url.origin !== base.origin || ![base.pathname, base.pathname + 'index.html'].includes(url.pathname)) return null;
+  if (url.origin !== base.origin || ![base.pathname, base.pathname + 'index.html', base.pathname + 'bourg'].includes(url.pathname)) return null;
   if ([...url.searchParams.keys()].some(key => key !== 'g')) return null;
   const id = url.searchParams.get('g') || 'bourg';
   return /^[\w-]{1,128}$/.test(id) ? id : null;

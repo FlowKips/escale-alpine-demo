@@ -1,8 +1,36 @@
 <!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#123e43"><title>L’Escale Alpine · Bourg-Saint-Maurice</title><link rel="stylesheet" href="assets/fonts.css"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="walk.css"><link rel="stylesheet" href="services.css"><script defer src="guest-data.js"></script><script defer src="walk.js"></script><script defer src="services.js"></script><link rel="stylesheet" href="nearby.css"><script defer src="nearby.js"></script><link rel="stylesheet" href="traveler-tools.css"><link rel="stylesheet" href="stay.css"><script defer src="traveler-tools.js"></script><script defer src="stay.js"></script><script defer src="offline.js"></script><script defer src="app.js"></script></head>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#faf9f5">
+  <meta name="robots" content="noindex,nofollow">
+  <title>ManoaHome · Bourg-Saint-Maurice</title>
+  <script>if (location.pathname === '/guide') location.replace('/guide/bourg' + location.search + location.hash)</script>
+  <link rel="icon" href="assets/favicon.svg">
+  <link rel="preload" href="assets/alpages.webp" as="image">
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="walk.css">
+  <link rel="stylesheet" href="services.css">
+  <link rel="stylesheet" href="traveler-tools.css">
+  <link rel="stylesheet" href="stay.css">
+  <link rel="stylesheet" href="extras.css">
+  <link rel="stylesheet" href="nearby.css">
+  <script defer src="guest-data.js"></script>
+  <script defer src="walk.js"></script>
+  <script defer src="services.js"></script>
+  <script defer src="basemap.js"></script>
+  <script defer src="nearby.js"></script>
+  <script defer src="traveler-tools.js"></script>
+  <script defer src="stay.js"></script>
+  <script defer src="offline.js"></script>
+  <script defer src="app.js"></script>
+</head>
 <body>
 <svg aria-hidden="true" class="defs" xmlns="http://www.w3.org/2000/svg"><defs>
-<symbol id="mount" viewBox="0 0 42 36"><path d="m2 29 13-21 7 11 4-6 13 16M10.5 15l4.7 2.5 3.2-3.1M22 20l5 8M2 32h37"/><circle cx="29" cy="6" r="2.8"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
+<symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-14 4h3m4 0h3"/></symbol>
 <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
 <symbol id="in" viewBox="0 0 24 24"><path d="M14 4h6v16h-6M3 12h12m-5-5 5 5-5 5"/></symbol>
 <symbol id="out" viewBox="0 0 24 24"><path d="M10 4H4v16h6M9 12h12m-5-5 5 5-5 5"/></symbol>
@@ -15,24 +43,30 @@
 <symbol id="book" viewBox="0 0 24 24"><path d="M12 6c-3-2-6-2-9-1v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1Zm0 0v14"/></symbol>
 </defs></svg>
 <header><div class="top shell">
-<a class="brand" href="#accueil" data-show="arrival"><span class="brand-mark"><svg aria-hidden="true"><use href="#mount"/></svg></span><span>L’Escale <em>Alpine</em></span></a>
-<nav aria-label="Navigation"><a href="#pratique" data-show="arrival" data-t="arrivalNav"></a><a href="#pratique" data-show="contact" data-t="contactNav"></a></nav>
+<a class="brand" href="#accueil" data-show="arrival"><svg aria-hidden="true" viewBox="0 0 64 40"><path d="M2 36 23 4l21 32M14 36l9-14 9 14M29 13l6-9 22 32H45L35 21"/></svg><span>Manoa<span>Home</span></span></a>
+<span class="book-name" data-t="welcomeBook"></span>
+<button id="dates-toggle" aria-controls="stay-dates"><svg aria-hidden="true"><use href="#calendar"/></svg><span data-t="stay"></span></button>
 <button id="search-guide" class="search-guide" aria-label="Rechercher dans le livret"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span data-t="search">Rechercher</span></button><div class="language"><button id="lang" aria-expanded="false" aria-controls="lang-options"><svg><use href="#globe"/></svg><b>FR</b><svg class="tiny"><use href="#down"/></svg></button><div id="lang-options" hidden><button lang="fr" data-lang="fr">Français</button><button lang="en" data-lang="en">English</button></div></div>
 </div></header>
 <div id="guide-loading" class="shell" role="status">Ouverture du livret…</div><main id="accueil" class="shell" hidden>
-<div class="hero-wrap"><div id="stay"></div>
-<section class="hero"><div class="hero-inner"><div class="kicker hero-kicker"><svg aria-hidden="true"><use href="#book"/></svg><i data-t="welcomeBook"></i></div><h1>Bourg-Saint-<wbr>Maurice</h1>
+<div id="stay"></div><div class="hero-wrap">
+<section class="hero"><div class="hero-inner"><div class="hello" data-t="welcome"></div><h1>Bourg-Saint-<wbr>Maurice</h1>
 <a class="address" href="https://www.google.com/maps/dir/?api=1&amp;destination=15+place+de+la+Gare%2C+73700+Bourg-Saint-Maurice%2C+France" target="_blank" rel="noopener"><svg><use href="#pin"/></svg><span>15 place de la Gare</span><span class="address-action" data-t="directions"></span><svg class="address-arrow"><use href="#diag"/></svg></a>
 <div class="hero-actions"><button class="start" id="start"><svg aria-hidden="true"><use href="#route"/></svg><span></span><svg aria-hidden="true"><use href="#right"/></svg></button><span class="hero-progress" id="hero-progress"></span></div></div></section>
 <div class="essentials"><div class="fact"><div class="fact-icon"><svg><use href="#in"/></svg></div><div><span data-t="arrival"></span><strong data-t="checkin"></strong></div></div><div class="fact"><div class="fact-icon"><svg><use href="#out"/></svg></div><div><span data-t="departure"></span><strong data-t="checkout"></strong></div></div><button id="gate-help"><svg><use href="#moon"/></svg><span><strong data-t="gate"></strong><small data-t="late"></small></span><svg class="gate-arrow"><use href="#right"/></svg></button></div>
 </div>
-<section id="pratique" aria-labelledby="stay-title"><h2 class="sr-only" id="stay-title" data-t="practical"></h2><p id="arrival-confirmation" role="status" hidden></p><div id="services"></div><section id="arrivee"><aside id="common-guide" data-common hidden><h3 data-t="commonTitle"></h3><p></p></aside><div class="section-title"><div><h2 data-t="stepsTitle"></h2></div><div class="count"><svg><use href="#route"/></svg><span data-t="four"></span></div></div>
-<div class="cards" id="cards"></div><section class="apartment" aria-labelledby="apt-title">
+<section id="pratique" aria-labelledby="stay-title"><h2 class="sr-only" id="stay-title" data-t="practical"></h2><p id="arrival-confirmation" role="status" hidden></p><div id="services"></div><section id="arrivee"><aside id="common-guide" data-common hidden><h3 data-t="commonTitle"></h3><p></p></aside><div class="discover"><div class="steps"><div class="section-title"><div><h2 data-t="stepsTitle"></h2></div><div class="count"><svg><use href="#route"/></svg><span data-t="four"></span></div></div>
+<div class="cards" id="cards"></div></div><section class="mini" aria-labelledby="mini-title">
+  <div class="section-title"><h2 id="mini-title" data-t="around"></h2>
+  <button class="open-map" data-show="map"><span data-t="explore"></span><svg aria-hidden="true"><use href="#expand"/></svg></button></div>
+  <div id="mini-map" class="scene"></div>
+</section></div>
+<section class="apartment" aria-labelledby="apt-title">
 <h2 id="apt-title" data-t="aptTitle"></h2>
 <p class="demo-info" data-t="aptDemo"></p>
 <details><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 14.5V6a3 3 0 0 1 6 0v8.5a5 5 0 1 1-6 0Z"/><path d="M12 9v8"/><circle cx="12" cy="18" r="1"/></svg><span data-t="heat"></span><svg aria-hidden="true"><use href="#down"/></svg></summary>
 <div class="apartment-guide"><figure><img id="thermostat-photo" alt="" loading="lazy"><figcaption><span data-t="thermostatCaption"></span> · <a href="https://www.videgro.net/" target="_blank" rel="noopener">Vincent de Groot</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></figcaption></figure><p data-t="heatHow"></p></div></details>
 <details><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 6h16M8 6V4h8v2M6 6l1 14h10l1-14M10 10v6m4-6v6"/></svg><span data-t="sort"></span><svg aria-hidden="true"><use href="#down"/></svg></summary><p data-t="sortHow"></p></details>
-</section><section id="nearby"></section><div id="questions"></div></section></section>
-</main><footer><div class="shell"><span class="footer-brand">L’Escale Alpine</span><button id="offline-guide" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg><span>Garder sur mon téléphone</span></button></div></footer>
+</section><div id="questions"></div></section></section>
+</main><footer><div class="shell"><a class="footer-brand" href="https://manoahome.com" target="_blank" rel="noopener">ManoaHome</a><span class="demo-label" data-t="demo"></span><button id="offline-guide" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg><span>Garder sur mon téléphone</span></button></div></footer>
 </body></html>

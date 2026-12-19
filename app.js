@@ -1,11 +1,11 @@
 const copy = {
  fr: {
-  search:'Rechercher',commonTitle:'Le mot de votre hôte',aptTitle:'Dans l’appartement',aptDemo:'Chauffage et tri · consignes fictives pour la démo.',heat:'Régler le chauffage',heatHow:'Le thermostat se trouve dans le séjour, à côté de la porte. Tournez la molette jusqu’à 19 °C pour la soirée ou jusqu’à 17 °C en cas d’absence prolongée.',thermostatCaption:'Thermostat d’illustration',sort:'Trouver les bacs de tri',sortHow:'Sous l’évier, utilisez le bac jaune pour les emballages vides et les papiers. Le bac gris accueille les ordures ménagères. Pour vider les bacs, le local poubelles se trouve au rez-de-chaussée, au fond de la cour.',home:'Accueil',gate:'Portail fermé ?',late:'Accès après 21 h 30',resumeMark:'En cours',contactNav:'Contact',resume:'Reprendre mon arrivée',replay:'Revoir mon arrivée',photo:'Photo',faqTitle:'Questions à l’arrivée',arrived:'Vous avez récupéré les clés. Bienvenue dans l’appartement !',arrivalNav:'Mon arrivée',practical:'Infos pratiques',welcomeBook:'Livret d’accueil · Démonstration',welcome:'Bienvenue à',start:'Guidez-moi jusqu’aux clés',arrival:'Arrivée dès',departure:'Départ au plus tard',checkin:'16 h 00',checkout:'10 h 00',directions:'Itinéraire',stepsKicker:'Pas à pas',stepsTitle:'Du portail aux clés',four:'4 étapes',stay:'Pendant le séjour',step:'Étape',lang:'Choisir la langue',
+  search:'Rechercher',commonTitle:'Le mot de votre hôte',aptTitle:'Dans l’appartement',aptDemo:'Chauffage et tri · consignes fictives pour la démo.',heat:'Régler le chauffage',heatHow:'Le thermostat se trouve dans le séjour, à côté de la porte. Tournez la molette jusqu’à 19 °C pour la soirée ou jusqu’à 17 °C en cas d’absence prolongée.',thermostatCaption:'Thermostat d’illustration',sort:'Trouver les bacs de tri',sortHow:'Sous l’évier, utilisez le bac jaune pour les emballages vides et les papiers. Le bac gris accueille les ordures ménagères. Pour vider les bacs, le local poubelles se trouve au rez-de-chaussée, au fond de la cour.',home:'Accueil',gate:'Portail fermé ?',late:'Accès après 21 h 30',resumeMark:'En cours',contactNav:'Contact',resume:'Reprendre mon arrivée',replay:'Revoir mon arrivée',photo:'Photo',faqTitle:'Questions à l’arrivée',arrived:'Vous avez récupéré les clés. Bienvenue dans l’appartement !',arrivalNav:'Mon arrivée',practical:'Infos pratiques',welcomeBook:'Livret d’accueil',welcome:'Bienvenue à',start:'Démarrer mon arrivée',arrival:'Arrivée dès',departure:'Départ au plus tard',checkin:'16 h 00',checkout:'10 h 00',directions:'Itinéraire',stepsKicker:'Pas à pas',stepsTitle:'Mon arrivée',four:'4 étapes',stay:'Mes dates',around:'Autour de moi',explore:'Explorer en 3D',demo:'Livret de démonstration',step:'Étape',lang:'Choisir la langue',
   cards:[['La résidence','Rejoindre la place de la Gare'],['La galerie','Franchir le portail'],['Le premier étage','Trouver le bon palier'],['Les clés','Entrer dans l’appartement']],
   faq:[['Comment entrer après 21 h 30 ?','Le portail de la galerie se ferme après 21 h 30. L’étape 2 présente la porte de gauche et un code fictif pour la démonstration.','Voir l’accès à la galerie',1],['Où trouver le code de la boîte à clés ?','Vous recevrez ce code dans la messagerie de votre plateforme de réservation. La boîte à clés se trouve à côté de la porte de l’appartement.','Repérer la boîte à clés',3],['À quelle heure dois-je libérer le logement ?','Le jour de votre départ, merci de libérer l’appartement au plus tard à 10 h.']]
  },
  en: {
-  search:'Search',commonTitle:'A note from your host',aptTitle:'Inside the apartment',aptDemo:'Heating and recycling · fictional instructions for this demo.',heat:'Adjust the heating',heatHow:'The thermostat is in the living room beside the door. Turn the dial to 19 °C for the evening or 17 °C if you plan to be out for an extended period.',thermostatCaption:'Illustrative thermostat',sort:'Find the recycling bins',sortHow:'Under the sink, use the yellow bin for empty packaging and paper. Use the grey bin for general waste. To empty them, go to the bin room on the ground floor at the far end of the courtyard.',home:'Home',gate:'Gate closed?',late:'Entry after 9:30 pm',resumeMark:'In progress',contactNav:'Contact',resume:'Continue my arrival',replay:'Replay my arrival',photo:'Photo',faqTitle:'Arrival questions',arrived:'You’ve collected the keys. Welcome to the apartment!',arrivalNav:'My arrival',practical:'Practical information',welcomeBook:'Welcome guide · Demo',welcome:'Welcome to',start:'Guide me to the keys',arrival:'Check-in from',departure:'Check-out by',checkin:'4:00 pm',checkout:'10:00 am',directions:'Get directions',stepsKicker:'Step by step',stepsTitle:'From the gate to your keys',four:'4 steps',stay:'During your stay',step:'Step',lang:'Choose a language',
+  search:'Search',commonTitle:'A note from your host',aptTitle:'Inside the apartment',aptDemo:'Heating and recycling · fictional instructions for this demo.',heat:'Adjust the heating',heatHow:'The thermostat is in the living room beside the door. Turn the dial to 19 °C for the evening or 17 °C if you plan to be out for an extended period.',thermostatCaption:'Illustrative thermostat',sort:'Find the recycling bins',sortHow:'Under the sink, use the yellow bin for empty packaging and paper. Use the grey bin for general waste. To empty them, go to the bin room on the ground floor at the far end of the courtyard.',home:'Home',gate:'Gate closed?',late:'Entry after 9:30 pm',resumeMark:'In progress',contactNav:'Contact',resume:'Continue my arrival',replay:'Replay my arrival',photo:'Photo',faqTitle:'Arrival questions',arrived:'You’ve collected the keys. Welcome to the apartment!',arrivalNav:'My arrival',practical:'Practical information',welcomeBook:'Welcome guide',welcome:'Welcome to',start:'Start my arrival',arrival:'Check-in from',departure:'Check-out by',checkin:'4:00 pm',checkout:'10:00 am',directions:'Get directions',stepsKicker:'Step by step',stepsTitle:'My arrival',four:'4 steps',stay:'My dates',around:'Nearby',explore:'Explore in 3D',demo:'Demo guide',step:'Step',lang:'Choose a language',
   cards:[['The residence','Find Place de la Gare'],['The gallery','Go through the gate'],['The first floor','Find the landing'],['The keys','Enter the apartment']],
   faq:[['How do I get in after 9:30 pm?','The gallery gate closes after 9:30 pm. Step 2 shows the door on the left and a fictional code for this demo.','See gallery access',1],['Where can I find the key box code?','You will receive the code in your booking platform inbox. The key box is next to the apartment door.','Locate the key box',3],['What time should I check out?','On your departure day, please leave the apartment by 10 am.']]
  }
@@ -45,10 +45,10 @@ function render(language){
  const confirmation=document.querySelector('#arrival-confirmation');
  if(!confirmation.hidden)confirmation.textContent=strings.arrived;
  document.querySelector('#thermostat-photo').src='assets/thermostat.jpg';
- window.renderNearby(language);
  window.renderServices(language);
+ window.renderNearby(language);
  const guide=window.guideData;
- document.title=guide.name+' · L’Escale Alpine';
+ document.title=guide.name+' · ManoaHome';
  document.querySelector('h1').textContent=guide.name;
  const addressLink=document.querySelector('.address');
  addressLink.querySelector('span').textContent=guide.address.split(',')[0];
@@ -58,6 +58,7 @@ function render(language){
  document.querySelector('#common-guide').hidden=!note;
  document.querySelector('#common-guide p').textContent=note||'';
  window.renderStay(language);
+ document.querySelector('#dates-toggle').setAttribute('aria-label',strings.stay);
  window.setupOffline(language);
  refreshArrival();
  window.attachGuideTools();
@@ -84,10 +85,17 @@ window.guideReady.then(guide=>{
  if(!guide)return;
  document.querySelector('main').hidden=false;
  render(initial);
+ if(location.hash==='#carte') window.selectService('map');
  document.querySelector('#guide-loading').hidden=true;
 });
 document.querySelector('#search-guide').onclick=()=>{if(window.guideData)window.openGuideSearch()};
 document.querySelector('#offline-guide').onclick=()=>{if(window.guideData)window.saveGuideOffline()};
+document.querySelector('#dates-toggle').onclick=()=>{
+ const edit = document.querySelector('.stay-edit');
+ if (!edit) return;
+ edit.click();
+ if(document.querySelector('#stay-dates').hidden)document.querySelector('#dates-toggle').focus();
+};
 document.querySelector('#start').addEventListener('click',()=>window.openArrival());
 document.querySelector('#gate-help').addEventListener('click',()=>window.openGate());
 window.addEventListener('arrivalchange',refreshArrival);

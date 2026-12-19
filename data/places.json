@@ -1,0 +1,151 @@
+{
+  "home": {
+    "lat": 45.618783,
+    "lng": 6.770782
+  },
+  "places": [
+    {
+      "id": "funiculaire",
+      "name": "Funiculaire des Arcs",
+      "category": "transport",
+      "lat": 45.614173,
+      "lng": 6.774133,
+      "address": "Gare aval · Bourg-Saint-Maurice",
+      "fr": "Suivez la liaison piétonne depuis la gare SNCF. Comptez ensuite 7 minutes de montée jusqu’à Arc 1600. Vérifiez le dernier retour avant de partir.",
+      "en": "Follow the pedestrian link from the railway station. The ride up to Arc 1600 takes 7 minutes. Check the last return before setting off.",
+      "url": "https://www.lesarcs.com/fr/guide-pratique-les-arcs/le-funiculaire-des-arcs"
+    },
+    {
+      "id": "cuchet",
+      "name": "Boulangerie Cuchet",
+      "category": "food",
+      "lat": 45.617092,
+      "lng": 6.76731,
+      "address": "215 Grande Rue",
+      "fr": "Pains, pâtisseries et en-cas salés à emporter pour le petit-déjeuner ou une randonnée.",
+      "en": "Pick up bread, pastries and savoury snacks for breakfast or a hike.",
+      "url": "https://www.lesarcs.com/fr/sejourner/tous-les-commerces-et-restaurants/boulangerie-cuchet"
+    },
+    {
+      "id": "beaufort",
+      "name": "Coopérative laitière",
+      "category": "shops",
+      "lat": 45.61991,
+      "lng": 6.770711,
+      "address": "Place Castex",
+      "fr": "Goûtez le Beaufort AOP et découvrez sa fabrication dans l’espace d’exposition de la coopérative.",
+      "en": "Try local Beaufort cheese and discover how it is made in the dairy’s exhibition space.",
+      "url": "https://www.lesarcs.com/fr/sejourner/tous-les-commerces-et-restaurants/cooperative-laitiere-de-haute-tarentaise-magasin"
+    },
+    {
+      "id": "pharmacie",
+      "name": "Pharmacie du Haut Bourg",
+      "category": "health",
+      "lat": 45.6186313,
+      "lng": 6.7698126,
+      "address": "1 avenue de la Gare",
+      "fr": "Une pharmacie près de la gare pour vos besoins de santé courants.",
+      "en": "A pharmacy close to the railway station for everyday health needs.",
+      "url": "https://annuaire-entreprises.data.gouv.fr/etablissement/82089734600020"
+    },
+    {
+      "id": "gare",
+      "name": "Gare SNCF",
+      "category": "transport",
+      "lat": 45.618606,
+      "lng": 6.771297,
+      "address": "Place de la Gare",
+      "fr": "Accès aux trains et à la liaison piétonne vers le funiculaire des Arcs.",
+      "en": "Catch your train or follow the pedestrian link to Les Arcs funicular.",
+      "url": "https://www.lesarcs.com/fr/gare-de-bourg-saint-maurice"
+    },
+    {
+      "id": "parking",
+      "name": "Parking P1 · Gare Hôtel de Ville",
+      "category": "transport",
+      "lat": 45.61725,
+      "lng": 6.77074,
+      "address": "131 avenue Maréchal Leclerc",
+      "fr": "Parking public proche de la gare. Vérifiez les tarifs et les conditions de stationnement avant de laisser votre véhicule.",
+      "en": "Public car park near the station. Check current rates and parking conditions before leaving your car.",
+      "url": "https://www.lesarcs.com/fr/guide-pratique-les-arcs/parkings"
+    },
+    {
+      "id": "cafe-velo",
+      "name": "Allez Café Vélo",
+      "category": "food",
+      "lat": 45.617356,
+      "lng": 6.769724,
+      "address": "55 avenue du Centenaire",
+      "fr": "Café de spécialité et petite restauration dans un lieu qui accueille aussi un atelier vélo.",
+      "en": "Speciality coffee and light bites in a café that also houses a bike workshop.",
+      "url": "https://www.lesarcs.com/fr/sejourner/tous-les-commerces-et-restaurants/allez-cafe-velo"
+    },
+    {
+      "id": "cinema",
+      "name": "Cinéma Cœur d’Or",
+      "category": "see",
+      "lat": 45.622472,
+      "lng": 6.777395,
+      "address": "Rue Saint-Jean",
+      "fr": "Trois salles pour une soirée cinéma ou une sortie à l’abri de la pluie. Retrouvez les séances sur la fiche du cinéma.",
+      "en": "Three screens for a film night or a rainy-day outing. Check the cinema listing for showtimes.",
+      "url": "https://www.lesarcs.com/fr/cinema-coeur-dor"
+    },
+    {
+      "id": "super-u",
+      "name": "Super U",
+      "category": "shops",
+      "lat": 45.623703,
+      "lng": 6.781408,
+      "address": "Route des Arcs",
+      "fr": "Supermarché pour les courses du séjour, avec une laverie et une station-service sur place.",
+      "en": "A supermarket for your stay, with an on-site laundrette and petrol station.",
+      "url": "https://www.lesarcs.com/fr/sejourner/tous-les-commerces-et-restaurants/super-u-bourg-saint-maurice"
+    },
+    {
+      "id": "cafe-gare",
+      "name": "Café de la Gare",
+      "category": "food",
+      "lat": 45.618941,
+      "lng": 6.770734,
+      "address": "47 place de la Gare",
+      "fr": "Brasserie face à la gare, avec pizzas et en-cas à emporter.",
+      "en": "A brasserie facing the station, serving pizzas and takeaway snacks.",
+      "url": "https://www.lesarcs.com/fr/sejourner/tous-les-commerces-et-restaurants/cafe-de-la-gare"
+    },
+    {
+      "id": "tourisme",
+      "name": "Office de tourisme",
+      "category": "see",
+      "lat": 45.618765,
+      "lng": 6.771315,
+      "address": "30 place de la Gare",
+      "fr": "Passez prendre un plan ou demander conseil pour une balade adaptée à la saison.",
+      "en": "Pick up a map or ask for help choosing a walk for the season.",
+      "url": "https://www.lesarcs.com/fr/office-de-tourisme-de-bourg-saint-maurice"
+    },
+    {
+      "id": "eglise",
+      "name": "Église de Bourg-Saint-Maurice",
+      "category": "see",
+      "lat": 45.616119,
+      "lng": 6.766598,
+      "address": "Centre-ville · Bourg-Saint-Maurice",
+      "fr": "Un point de repère pour une promenade à pied dans le centre de Bourg-Saint-Maurice.",
+      "en": "A landmark for a walk through the centre of Bourg-Saint-Maurice.",
+      "url": "https://www.lesarcs.com/fr/eglise-de-bourg-saint-maurice"
+    },
+    {
+      "id": "cimes",
+      "name": "Pharmacie des Cimes",
+      "category": "health",
+      "lat": 45.6218079,
+      "lng": 6.7753091,
+      "address": "485 avenue du Stade",
+      "fr": "Une autre pharmacie sur l’avenue du Stade, dans le secteur du cinéma.",
+      "en": "Another pharmacy on avenue du Stade, near the cinema.",
+      "url": "https://annuaire-entreprises.data.gouv.fr/etablissement/38883112500025"
+    }
+  ]
+}

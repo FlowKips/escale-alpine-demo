@@ -74,6 +74,8 @@
       '<p>' + t.device + '</p><div class="stay-form-actions"><button type="submit">' + t.save + '</button>' +
       '<button type="button" class="stay-cancel">' + t.cancel + '</button>' +
       (dates ? '<button type="button" class="stay-clear">' + t.remove + '</button>' : '') + '</div></form>';
+    const datesToggle = document.getElementById('dates-toggle');
+    datesToggle.setAttribute('aria-expanded', 'false');
     const edit = host.querySelector('.stay-edit');
     const form = host.querySelector('form');
     const arrival = form.elements.arrival;
@@ -81,17 +83,18 @@
     function toggle(open) {
       form.hidden = !open;
       edit.setAttribute('aria-expanded', String(open));
+      datesToggle.setAttribute('aria-expanded',String(open));
       if (open) {
         arrival.value = dates?.arrival || '';
         departure.value = dates?.departure || '';
         departure.setCustomValidity('');
         arrival.focus();
-      } else edit.focus();
+      } else (dates ? edit : datesToggle).focus();
     }
     function finish(newDates) {
       saveDates(newDates);
       renderStay(language);
-      host.querySelector('.stay-edit').focus();
+      (newDates ? host.querySelector('.stay-edit') : datesToggle).focus();
     }
     edit.onclick = () => toggle(form.hidden);
     host.querySelector('.stay-cancel').onclick = () => toggle(false);

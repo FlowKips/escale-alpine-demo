@@ -1,7 +1,4 @@
 #services {
-  --service-ink: #123e43;
-  --service-accent: #e2ef9b;
-  --service-cream: #fcfbf5;
   margin-top: 21px;
 }
 #services.service-navigation-used {
@@ -9,55 +6,58 @@
 }
 .service-tabs {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  margin-bottom: 20px;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  margin-bottom: 24px;
   padding: 5px;
-  color: #fff;
-  background: var(--service-ink);
-  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  border-radius: 999px;
 }
 .service-tabs button {
   position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 9px;
+  gap: clamp(5px, 1vw, 10px);
   min-height: 46px;
-  padding: 8px;
+  padding: 6px 0;
   border: 0;
-  border-radius: 8px;
-  font: 600 14px var(--sans);
-  color: #e6eeea;
+  border-radius: 999px;
+  font: 550 clamp(13px, 1.4vw, 15px)/1.2 var(--sans);
+  white-space: nowrap;
+  color: var(--muted);
   background: transparent;
+  touch-action: manipulation;
+  transition: color .18s, background-color .18s;
 }
 .service-tabs button:hover {
-  background: #245157;
+  background: var(--mist);
+  color: var(--ink);
 }
 .service-tabs button[aria-selected="true"] {
-  color: var(--service-ink);
-  background: var(--service-accent);
+  color: white;
+  background: var(--ink);
 }
 .service-tabs button:focus-visible {
-  outline: 2px solid #fff;
-  outline-offset: -3px;
-  box-shadow: inset 0 0 0 5px var(--service-ink);
+  outline: 2px solid var(--gold);
+  outline-offset: 1px;
 }
 .service-tabs svg, .service-panel svg {
-  width: 18px;
-  height: 18px;
+  width: 20px;
+  height: 20px;
   flex: none;
   stroke-width: 1.65;
 }
 .service-panel:not([hidden]) {
   display: grid;
-  grid-template-columns: minmax(220px, .75fr) 1.4fr;
+  grid-template-columns: minmax(220px, .75fr) minmax(0, 1.4fr);
   overflow: hidden;
-  border: 1px solid #d5dad1;
-  border-radius: 15px;
-  background: var(--service-cream);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: white;
 }
 .service-panel:focus-visible, .arrival-service-panel:focus-visible {
-  outline: 3px solid #a36943;
+  outline: 2px solid var(--gold);
   outline-offset: 3px;
 }
 .service-masthead {
@@ -71,15 +71,17 @@
   gap: 34px;
   min-height: 248px;
   padding: clamp(24px, 3vw, 40px);
-  background: var(--service-ink);
-  color: #fff;
+  background: var(--ink);
+  color: white;
 }
 .service-masthead::before {
   content: "";
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: linear-gradient(110deg, #123e43b8, #10323758 85%), linear-gradient(to top, #0d3036dd, transparent 70%), url('assets/alpes.jpg') 65% 58% / cover;
+  background: linear-gradient(110deg, #192f3085, transparent 90%),
+    linear-gradient(to top, #122627ef, #192f3010 85%),
+    url('assets/alpages.webp') 65% 58% / cover;
 }
 .service-masthead-contact::before {
   background-position: 48% 47%;
@@ -88,23 +90,23 @@
   background-position: 85% 65%;
 }
 .service-symbol {
-  width: 44px;
-  height: 44px;
+  width: 46px;
+  height: 46px;
   display: grid;
   place-items: center;
-  background: var(--service-accent);
-  color: var(--service-ink);
-  border-radius: 11px;
+  background: var(--paper);
+  color: var(--gold);
+  border-radius: 50%;
 }
 .service-symbol svg {
-  width: 23px;
-  height: 23px;
+  width: 24px;
+  height: 24px;
 }
 .service-panel h3 {
   max-width: 13em;
   margin: 0;
-  font: 600 clamp(28px, 3.1vw, 48px)/1.06 var(--serif);
-  letter-spacing: -.055em;
+  font: 420 clamp(32px, 3.45vw, 52px)/1.02 var(--serif);
+  letter-spacing: -.03em;
   text-wrap: balance;
 }
 .service-content {
@@ -114,13 +116,14 @@
 }
 .service-information h4 {
   margin: 0 0 8px;
-  color: var(--service-ink);
-  font: 700 17px/1.3 var(--sans);
-  letter-spacing: -.025em;
+  color: var(--ink);
+  font: 420 clamp(24px, 2.2vw, 30px)/1.12 var(--serif);
+  letter-spacing: -.03em;
+  text-wrap: balance;
 }
 .service-information p, .service-information address {
   font: 400 15px/1.6 var(--sans);
-  color: #425655;
+  color: var(--muted);
 }
 .service-information p {
   margin: 0;
@@ -132,69 +135,141 @@
   margin: 8px 0 0;
 }
 .service-information address svg {
-  width: 14px;
-  height: 14px;
-  transform: translateY(2px);
+  color: var(--gold);
+  width: 17px;
+  height: 17px;
+  transform: translateY(3px);
 }
 .service-map-links {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: 4px 16px;
-  margin-top: 14px;
+  gap: 8px 18px;
+  margin-top: 18px;
 }
-.service-information a {
+.service-map-links a, .host-call {
   display: inline-flex;
-  min-height: 44px;
+  min-height: 46px;
   align-items: center;
-  gap: 8px;
-  font-weight: 650;
-  font-size: 13px;
+  justify-content: center;
+  gap: 9px;
+  font: 600 14px/1.4 var(--sans);
+  color: var(--gold);
+  text-underline-offset: 3px;
 }
-.service-information a:first-child {
-  border-radius: 8px;
-  padding: 10px 14px;
-  background: var(--service-ink);
+.service-map-links a:first-child, .host-call {
+  border: 0;
+  border-radius: 999px;
+  padding: 10px 20px;
+  background: var(--ink);
   color: white;
+  transition: background-color .18s;
 }
-.service-information a svg {
-  width: 14px;
-  height: 14px;
+.service-map-links a:first-child:hover, .host-call:hover {
+  background: var(--muted);
 }
-.service-information a:hover {
-  text-decoration: underline;
+.service-map-links svg, .host-call svg {
+  width: 17px;
+  height: 17px;
 }
 .wifi-credentials {
   display: grid;
   gap: 12px;
-  margin: 14px 0 0;
+  margin: 18px 0 0;
 }
 .wifi-credentials > div {
-  padding: 11px 15px;
-  border: 1px solid #dce1d2;
-  border-radius: 9px;
-  background: #f0f3e8;
+  padding: 14px 18px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--paper);
 }
-.wifi-credentials dt {
-  color: #435858;
-  font: 550 12px/1.45 var(--sans);
+.wifi-credentials dt, .host-role {
+  color: var(--gold);
+  font: 600 12px/1.45 var(--sans);
+  letter-spacing: .03em;
 }
 .wifi-credentials dd {
-  margin: 3px 0 0;
-  color: var(--service-ink);
-  font: 550 16px/1.45 monospace;
+  margin: 4px 0 0;
+  color: var(--ink);
+  font: 550 17px/1.45 var(--sans);
   white-space: pre-wrap;
   overflow-wrap: anywhere;
+  -webkit-user-select: all;
+  user-select: all;
 }
 .wifi-credentials .wifi-empty {
-  font: 500 15px/1.45 var(--sans);
+  font-weight: 400;
+  font-size: 15px;
 }
 #services #arrivee {
   padding-top: 10px;
 }
+.host-card {
+  margin-bottom: 22px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid var(--line);
+}
+.host-identity {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.host-identity strong, .host-role {
+  display: block;
+}
+.host-identity strong {
+  margin-top: 4px;
+  font: 420 27px/1.1 var(--serif);
+  letter-spacing: -.03em;
+  color: var(--ink);
+}
+.host-initials {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  font: 420 21px/1 var(--serif);
+  color: var(--ink);
+  background: var(--mist);
+}
+.host-call {
+  margin-top: 15px;
+}
+.host-call[data-active="true"] {
+  background: var(--gold);
+}
+.service-information .call-status:not(:empty) {
+  margin-top: 10px;
+}
+.key-return {
+  margin-top: 22px;
+  border-top: 1px solid var(--line);
+  padding-top: 22px;
+}
+.key-return-body {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  margin-top: 14px;
+}
+.key-return ol {
+  margin: 0;
+  flex: 1;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.55;
+}
+.key-return img {
+  width: min(33%, 135px);
+  height: auto;
+  border-radius: 12px;
+}
 @media (max-width: 700px) {
   :root {
-    --service-nav-height: calc(67px + env(safe-area-inset-bottom, 0px));
+    --service-nav-height: calc(70px + env(safe-area-inset-bottom, 0px));
     scroll-padding-bottom: calc(var(--service-nav-height) + 10px);
   }
   body {
@@ -213,139 +288,75 @@
     right: 0;
     left: 0;
     margin: 0;
-    padding: 5px max(5px, env(safe-area-inset-right)) calc(5px + env(safe-area-inset-bottom)) max(5px, env(safe-area-inset-left));
+    padding: 6px max(4px, env(safe-area-inset-right)) calc(6px + env(safe-area-inset-bottom)) max(4px, env(safe-area-inset-left));
     height: var(--service-nav-height);
+    border-width: 1px 0 0;
     border-radius: 0;
-    box-shadow: 0 -3px 14px #143b3c18;
+    box-shadow: 0 -4px 24px #192f300b;
   }
   .service-tabs button {
     flex-direction: column;
-    gap: 4px;
+    gap: 5px;
     min-height: 0;
-    padding: 4px 0;
-    border-radius: 8px;
-    font-size: 11.5px;
-    line-height: 1.1;
+    padding: 5px 0;
+    border-radius: 16px;
+    font-size: clamp(10.5px, 3vw, 12px);
+    line-height: 1.15;
+    letter-spacing: -.01em;
   }
   .service-tabs button svg {
-    width: 20px;
-    height: 20px;
+    width: 22px;
+    height: 22px;
+  }
+  .service-tabs button[aria-selected="true"] {
+    background: transparent;
+    color: var(--ink);
+    font-weight: 650;
+  }
+  .service-tabs button[aria-selected="true"] svg {
+    color: white;
+    background: var(--ink);
+    border-radius: 999px;
+    padding: 4px 12px;
+    width: 46px;
+    height: 30px;
+    margin-block: -4px;
+  }
+  :lang(en) .service-tabs button[data-service="departure"] {
+    font-size: clamp(10px, 2.85vw, 12px);
+    letter-spacing: -.025em;
   }
   .service-panel:not([hidden]) {
     display: block;
-    border-radius: 13px;
+    border-radius: 16px;
   }
   .service-masthead {
-    min-height: 160px;
-    gap: 22px;
+    min-height: 158px;
+    gap: 25px;
     padding: 20px;
   }
   .service-masthead::before {
     background-position: center 53%;
   }
   .service-symbol {
-    width: 35px;
-    height: 35px;
-    border-radius: 8px;
+    width: 40px;
+    height: 40px;
   }
   .service-symbol svg {
-    width: 20px;
-    height: 20px;
+    width: 22px;
+    height: 22px;
   }
   .service-panel h3 {
-    font-size: clamp(29px, 8.6vw, 37px);
+    font-size: clamp(31px, 8.6vw, 40px);
   }
   .service-content {
-    padding: 22px 18px;
+    padding: 24px 18px 14px;
   }
-}
-.host-card {
-  margin-bottom: 20px;
-  padding-bottom: 20px;
-  border-bottom: 1px solid #d5dad1;
-}
-.host-identity {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  margin-bottom: 8px;
-}
-.host-identity strong, .host-role {
-  display: block;
-}
-.host-identity strong {
-  margin-top: 2px;
-  font: 650 22px/1.2 var(--sans);
-  color: var(--service-ink);
-}
-.host-role {
-  color: #435858;
-  font-size: 13px;
-}
-.host-initials {
-  display: grid;
-  place-items: center;
-  width: 48px;
-  height: 48px;
-  border-radius: 50%;
-  font: 600 18px var(--serif);
-  color: var(--service-ink);
-  background: var(--service-accent);
-}
-.host-call {
-  min-height: 45px;
-  padding: 10px 15px;
-  margin-top: 13px;
-  display: inline-flex;
-  align-items: center;
-  gap: 9px;
-  color: white;
-  background: var(--service-ink);
-  border: none;
-  border-radius: 8px;
-  font: 650 14px var(--sans);
-}
-.host-call:hover {
-  background: #245157;
-}
-.service-information .call-status:not(:empty) {
-  margin-top: 10px;
-}
-.key-return {
-  margin-top: 20px;
-  border-top: 1px solid #d5dad1;
-  padding-top: 18px;
-}
-.key-return-body {
-  display: flex;
-  align-items: flex-start;
-  gap: 18px;
-  margin-top: 12px;
-}
-.key-return ol {
-  margin: 0;
-  padding-left: 22px;
-  flex: 1;
-  color: #425655;
-  font-size: 14px;
-  line-height: 1.55;
-}
-.key-return li {
-  padding-left: 2px;
-  margin-bottom: 9px;
-}
-.key-return li::marker {
-  font-weight: 650;
-  color: var(--service-ink);
-}
-.key-return img {
-  width: min(33%, 135px);
-  height: auto;
-  border-radius: 8px;
 }
 @media (max-width: 430px) {
   .key-return-body {
     flex-direction: column;
+    gap: 8px;
   }
   .key-return img {
     width: min(100%, 200px);
